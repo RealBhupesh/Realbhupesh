@@ -11,20 +11,16 @@ Lately: resumable coding agents, evidence-first research, and practical AI with 
 
 [Projects](#building-lately) · [Open source](#open-source) · [All repositories](#complete-repository-index) · [Email](mailto:realbhupesh@gmail.com)
 
-## Building lately
+## Selected engineering work
 
-| Project | What I'm building |
-| --- | --- |
-| [Relay](https://github.com/RealBhupesh/harness) | A resumable coding-agent harness with persisted progress, isolated worktrees, bounded usage, and independent verification. In development. |
-| [STOCKEX](https://github.com/RealBhupesh/stokex-research-harness-for-your-agents) | Indian-equity research tooling with point-in-time evidence, NSE data import, screening, backtesting, and auditable research bundles. No trade execution. |
-| [APAS V3](https://github.com/RealBhupesh/apasaiproject) | A multi-tenant GraphRAG reference implementation with access controls, temporal evidence, claim verification, and audit trails. Uses synthetic demo regulations. |
-| [Resend SDK](https://github.com/RealBhupesh/resend-sdk) | Unofficial TypeScript and Python clients generated from OpenAPI, with offline test mode. Package publishing pending. |
-| [Parley](https://github.com/RealBhupesh/parley) | A browser extension for exporting Discord conversations to Markdown, CSV, HTML, and PDF. |
-| [Asteria](https://github.com/RealBhupesh/Aichatbot) | A hotel guest-assistant demo with deterministic availability, staff-confirmed reservations, and human chat takeover. |
-| [CMF Watch AI](https://github.com/RealBhupesh/CMF-WATCH-AI) | BLE protocol research for CMF Watch Pro 2, plus a Python reply engine and proxy. Watch integration is still being validated. |
-| [ChangeGraph](https://github.com/RealBhupesh/changegraph) | Developer-infrastructure research into software changes and the evidence needed to ship them. |
-| [Indian Shopify Store Discovery](https://github.com/RealBhupesh/indian-shopify-stores) | A discovery pipeline that accepts stores only with Shopify signals and evidence of an Indian operating business. |
-| [Personal Website](https://github.com/RealBhupesh/personal-website) | My portfolio, writing, and public GitHub contribution discovery with attribution evidence. |
+- **[Relay](https://github.com/RealBhupesh/harness/blob/5532b2a674ada7cfb19a3f4b56c9ed7d5a473d4e/evals/README.md)**: A coding-agent harness that resumes interrupted work and verifies worker results independently. Its offline fixtures test the workflow, not general model capability.
+- **[STOCKEX](https://github.com/RealBhupesh/stokex-research-harness-for-your-agents/blob/15e1906021c66460b7b58bdcff7c6f9d3da9ae1e/README.md)**: A research tool for Indian equities. It filters stored evidence by what was known at a historical cutoff.
+- **[Buyout Radar](https://github.com/RealBhupesh/Buyout-Radar/blob/20e3c8516fcfdb82735d6cda36eebc201fb1e06f/docs/analyst-pilot-release.md)**: A filing pilot that maps 30 reported revenue and profit observations to pages in seven issuer PDFs.
+- **[Legolas](https://github.com/RealBhupesh/legolas/blob/2e54ca0d84de43868ff5fdd350d3f41a0cbd1a5d/README.md)**: A company-sourcing prototype that checks quotes against fetched pages and keeps estimates separate from reported figures.
+- **[Nestly Homes](https://github.com/RealBhupesh/nestly-homes/pull/1)**: A housing app with database-backed listings, messaging, and owner-controlled tour updates. The link shows the merged implementation.
+- **[AI Fitness Coach](https://github.com/RealBhupesh/ai-fitness-coach/blob/980b35fd7aae40813b4bd3678af0daa6eab6172f/src/lib/pose/tracking.worker.ts)**: Exercise feedback powered by a MediaPipe pose worker running in the browser.
+
+**Upstream work:** I fixed how [Wrangler displays dynamic retry delays](https://github.com/cloudflare/workers-sdk/pull/15569) and co-authored a [LiteLLM fix for audio in video containers](https://github.com/BerriAI/litellm/pull/58652) on the Vertex AI Gemini transcription path. Both changes merged.
 
 ## More of my work
 

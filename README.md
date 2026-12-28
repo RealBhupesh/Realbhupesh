@@ -1,11 +1,11 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <img src="./assets/hero-light.svg" alt="Bhupesh Cholake. A git graph of 50 pull requests merged into 31 upstream projects." width="100%">
+    <img src="./assets/hero-light.svg" alt="Bhupesh Cholake. A git graph with one branch per area of work: finance and private equity, AI agents, developer tools, mobile, web apps, sites, simulation, experiments and open source." width="100%">
   </picture>
 </p>
 
-I build AI agents, research tools that show their sources, and full-stack apps.
+I build private equity and finance tools, AI agents, developer tools, and mobile and web apps.
 
 ```text
 $ repos --by-language
@@ -43,15 +43,9 @@ Kotlin     ███                   4
 **50 pull requests merged across 31 upstream projects**, with 149 open and 87 closed without merging, as of 28 December 2026. [See them all](https://github.com/search?q=is%3Apr+author%3ARealBhupesh+is%3Amerged+-user%3ARealBhupesh+-repo%3Akrishkava29%2Flevi&type=pullrequests).
 
 - `28 Dec` **oras-project/oras** [#2808](https://github.com/oras-project/oras/pull/2808) Make terminal handler selection testable
-- `28 Dec` **thoughtbot/shoulda-matchers** [#1732](https://github.com/thoughtbot/shoulda-matchers/pull/1732) Look up qualified join tables through the database adapter
-- `28 Dec` **tmuxinator/tmuxinator** [#1089](https://github.com/tmuxinator/tmuxinator/pull/1089) Keep a Unicode project-name test running on macOS
 - `27 Dec` **dbcli/litecli** [#292](https://github.com/dbcli/litecli/pull/292) Support `.separator` for imports and CSV output
-- `14 Dec` **cloudflare/security-audit-skill** [#201](https://github.com/cloudflare/security-audit-skill/pull/201) Count router configuration in the effective scope only
 - `08 Dec` **openclaw/openclaw** [#214794](https://github.com/openclaw/openclaw/pull/214794) Restore tool calls that completed during a disconnect
 - `03 Dec` **dagster-io/dagster** [#34166](https://github.com/dagster-io/dagster/pull/34166) Raise an error when distinct dbt tests map to the same asset check
-- `01 Dec` **mcollina/fastq** [#115](https://github.com/mcollina/fastq/pull/115) Stop dispatch loops when a synchronous worker pauses
-- `16 Sep` **grafana/faro-web-sdk** [#2257](https://github.com/grafana/faro-web-sdk/pull/2257) Keep signals added while a batch is being sent
-- `14 Sep` **nestjs/schematics** [#2435](https://github.com/nestjs/schematics/pull/2435) Set an explicit `rootDir` in generated projects
 - `12 Sep` **cloudflare/workers-sdk** [#15574](https://github.com/cloudflare/workers-sdk/pull/15574) Stop Vite's file watcher reacting to Wrangler's own writes
 - `03 Sep` **getsentry/sentry-javascript** [#23992](https://github.com/getsentry/sentry-javascript/pull/23992) Stop tagging `DOMException.code` on browser events
 
@@ -60,7 +54,15 @@ I also co-authored merged changes in [LiteLLM](https://github.com/BerriAI/litell
 ## `~/all-projects`
 
 <details>
-<summary><b>80 public projects, grouped by type</b></summary>
+<summary><b>81 public projects, grouped by type</b></summary>
+
+### Finance and private equity
+
+- [Buyout-Radar](https://github.com/RealBhupesh/Buyout-Radar): Buyout sourcing for listed Indian companies, with every figure cited
+- [levi](https://github.com/krishkava29/levi): Private equity deal sourcing, built with krishkava29
+- [legolas](https://github.com/RealBhupesh/legolas): Company sourcing that checks claims against page text
+- [stokex-research-harness-for-your-agents](https://github.com/RealBhupesh/stokex-research-harness-for-your-agents): STOCKEX, point-in-time Indian equity research and deal modelling
+- [Evidence-Check-](https://github.com/RealBhupesh/Evidence-Check-): Checks financial claims against source filings
 
 ### AI agents and assistants
 
@@ -74,15 +76,7 @@ I also co-authored merged changes in [LiteLLM](https://github.com/BerriAI/litell
 - [career-ai-platform](https://github.com/RealBhupesh/career-ai-platform): Skill analysis, resume feedback and mock interviews
 - [anushka-career-navigator](https://github.com/RealBhupesh/anushka-career-navigator): Career navigation demo with interview practice
 - [anthra-ai-whiteboard](https://github.com/RealBhupesh/anthra-ai-whiteboard): Collaborative whiteboard that structures brainstorming
-
-### Research, finance and evidence
-
-- [Buyout-Radar](https://github.com/RealBhupesh/Buyout-Radar): Buyout sourcing for listed Indian companies, with every figure cited
-- [legolas](https://github.com/RealBhupesh/legolas): Company sourcing that checks claims against page text
-- [stokex-research-harness-for-your-agents](https://github.com/RealBhupesh/stokex-research-harness-for-your-agents): STOCKEX, point-in-time Indian equity research and deal modelling
-- [Evidence-Check-](https://github.com/RealBhupesh/Evidence-Check-): Checks financial claims against source filings
 - [apasaiproject](https://github.com/RealBhupesh/apasaiproject): APAS, a multi-tenant GraphRAG reference with claim checks and synthetic data
-- [indian-shopify-stores](https://github.com/RealBhupesh/indian-shopify-stores): Finds Indian Shopify stores and keeps only those with proof of operation
 
 ### Developer tools and extensions
 
@@ -92,6 +86,7 @@ I also co-authored merged changes in [LiteLLM](https://github.com/BerriAI/litell
 - [Mirro](https://github.com/RealBhupesh/Mirro): Camera mirroring and effects for Google Meet and Teams
 - [parley](https://github.com/RealBhupesh/parley): Exports Discord conversations to Markdown, CSV, HTML or PDF
 - [vmedulife-feedback-autofill](https://github.com/RealBhupesh/vmedulife-feedback-autofill): Autofills student feedback forms
+- [indian-shopify-stores](https://github.com/RealBhupesh/indian-shopify-stores): Finds Indian Shopify stores and keeps only those with proof of operation
 
 ### Mobile
 
@@ -170,4 +165,4 @@ I also co-authored merged changes in [LiteLLM](https://github.com/BerriAI/litell
 
 Forks and empty repositories are left out. [Browse every repository](https://github.com/RealBhupesh?tab=repositories).
 
-<sub>Each branch in the header is a real pull request, drawn by [`scripts/hero.py`](./scripts/hero.py).</sub>
+<sub>The header is drawn from the list above by [`scripts/hero.py`](./scripts/hero.py): each dot is a project, placed when its repository was created, or a merged pull request.</sub>

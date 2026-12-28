@@ -95,9 +95,9 @@ def main(repos, pulls, bold, regular):
             label = NAMES.get(repo, repo).lower()
             width = len(label) * 8.4
             right, left = (x - 6, x - 6 + width), (x + 6 - width, x + 6)
-            spots = [(-11, right), (-11, left)]
+            spots = [(-11, right)]
             if repo in FEATURED:
-                spots += [(23, right), (23, left)]
+                spots += [(-11, left), (23, right), (23, left)]
             for dy, (a, b) in spots:
                 if label and len(label) < 17 and b < RIGHT + 7 and all(b + 12 < c or a > d + 12 for c, d in used[dy]):
                     used[dy].append((a, b))

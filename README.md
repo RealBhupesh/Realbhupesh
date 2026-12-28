@@ -1,15 +1,24 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <img src="./assets/hero-light.svg" alt="Bhupesh Cholake, beside air flowing around an airfoil" width="100%">
+    <img src="./assets/hero-light.svg" alt="Bhupesh Cholake. Computed airflow around a NACA 4418 airfoil, with its surface pressure plotted below." width="100%">
   </picture>
 </p>
 
-I build AI agents, research tools that show their sources, and physics solvers. Most of it is Python and TypeScript, with some Kotlin and Swift.
+I build AI agents, research tools that show their sources, and physics solvers.
+
+```text
+$ repos --by-language
+TypeScript ████████████████████ 31
+JavaScript █████████            14
+HTML       ████████             12
+Python     ██████               10
+Kotlin     ███                   4
+```
 
 [Website](https://www.bhupeshcholake.in) · [Email](mailto:realbhupesh@gmail.com) · [All projects](#all-projects)
 
-## Building now
+## `~/now`
 
 | Project | What it does | Updated |
 | :-- | :-- | --: |
@@ -20,7 +29,7 @@ I build AI agents, research tools that show their sources, and physics solvers. 
 | **[VISIONJAR](https://github.com/RealBhupesh/praneeth-jarvis)** | Offline-first Android planner that moves unfinished work into real openings in your week. | 21&nbsp;Dec |
 | **[Bell](https://github.com/RealBhupesh/Bell-Agentic-Discord-Bot)** | Discord bot with moderation, AI chat and a deadpan personality. | 3&nbsp;Dec |
 
-## Selected work
+## `~/selected`
 
 - **[STOCKEX](https://github.com/RealBhupesh/stokex-research-harness-for-your-agents)**: Indian equity research that only uses what was known at a chosen date, plus an LBO engine that exports a live Excel model.
 - **[Relay](https://github.com/RealBhupesh/harness)**: a coding-agent harness that resumes interrupted work and verifies results independently. In development.
@@ -29,28 +38,26 @@ I build AI agents, research tools that show their sources, and physics solvers. 
 - **[Nestly Homes](https://github.com/RealBhupesh/nestly-homes)** · [live](https://nestly-homes.vercel.app): housing search with maps, tours, messaging and owner tools.
 - **[AI Fitness Coach](https://github.com/RealBhupesh/ai-fitness-coach)**: exercise feedback from pose tracking that runs in the browser.
 
-## Open source
+## `~/upstream`
 
 **50 pull requests merged across 31 upstream projects**, with 149 open and 87 closed without merging, as of 28 December 2026. [See them all](https://github.com/search?q=is%3Apr+author%3ARealBhupesh+is%3Amerged+-user%3ARealBhupesh+-repo%3Akrishkava29%2Flevi&type=pullrequests).
 
-| Merged | Project | Change |
-| :-- | :-- | :-- |
-| 28&nbsp;Dec | ORAS | [Make terminal handler selection testable](https://github.com/oras-project/oras/pull/2808) |
-| 28&nbsp;Dec | shoulda-matchers | [Look up qualified join tables through the database adapter](https://github.com/thoughtbot/shoulda-matchers/pull/1732) |
-| 28&nbsp;Dec | tmuxinator | [Keep a Unicode project-name test running on macOS](https://github.com/tmuxinator/tmuxinator/pull/1089) |
-| 27&nbsp;Dec | litecli | [Support `.separator` for imports and CSV output](https://github.com/dbcli/litecli/pull/292) |
-| 14&nbsp;Dec | Cloudflare security-audit-skill | [Count router configuration in the effective scope only](https://github.com/cloudflare/security-audit-skill/pull/201) |
-| 8&nbsp;Dec | OpenClaw | [Restore tool calls that completed during a disconnect](https://github.com/openclaw/openclaw/pull/214794) |
-| 3&nbsp;Dec | Dagster | [Raise an error when distinct dbt tests map to the same asset check](https://github.com/dagster-io/dagster/pull/34166) |
-| 1&nbsp;Dec | fastq | [Stop dispatch loops when a synchronous worker pauses](https://github.com/mcollina/fastq/pull/115) |
-| 16&nbsp;Sep | Grafana Faro | [Keep signals added while a batch is being sent](https://github.com/grafana/faro-web-sdk/pull/2257) |
-| 14&nbsp;Sep | NestJS | [Set an explicit `rootDir` in generated projects](https://github.com/nestjs/schematics/pull/2435) |
-| 12&nbsp;Sep | Cloudflare Workers SDK | [Stop Vite's file watcher reacting to Wrangler's own writes](https://github.com/cloudflare/workers-sdk/pull/15574) |
-| 3&nbsp;Sep | Sentry | [Stop tagging `DOMException.code` on browser events](https://github.com/getsentry/sentry-javascript/pull/23992) |
+- `28 Dec` **oras-project/oras** [#2808](https://github.com/oras-project/oras/pull/2808) Make terminal handler selection testable
+- `28 Dec` **thoughtbot/shoulda-matchers** [#1732](https://github.com/thoughtbot/shoulda-matchers/pull/1732) Look up qualified join tables through the database adapter
+- `28 Dec` **tmuxinator/tmuxinator** [#1089](https://github.com/tmuxinator/tmuxinator/pull/1089) Keep a Unicode project-name test running on macOS
+- `27 Dec` **dbcli/litecli** [#292](https://github.com/dbcli/litecli/pull/292) Support `.separator` for imports and CSV output
+- `14 Dec` **cloudflare/security-audit-skill** [#201](https://github.com/cloudflare/security-audit-skill/pull/201) Count router configuration in the effective scope only
+- `08 Dec` **openclaw/openclaw** [#214794](https://github.com/openclaw/openclaw/pull/214794) Restore tool calls that completed during a disconnect
+- `03 Dec` **dagster-io/dagster** [#34166](https://github.com/dagster-io/dagster/pull/34166) Raise an error when distinct dbt tests map to the same asset check
+- `01 Dec` **mcollina/fastq** [#115](https://github.com/mcollina/fastq/pull/115) Stop dispatch loops when a synchronous worker pauses
+- `16 Sep` **grafana/faro-web-sdk** [#2257](https://github.com/grafana/faro-web-sdk/pull/2257) Keep signals added while a batch is being sent
+- `14 Sep` **nestjs/schematics** [#2435](https://github.com/nestjs/schematics/pull/2435) Set an explicit `rootDir` in generated projects
+- `12 Sep` **cloudflare/workers-sdk** [#15574](https://github.com/cloudflare/workers-sdk/pull/15574) Stop Vite's file watcher reacting to Wrangler's own writes
+- `03 Sep` **getsentry/sentry-javascript** [#23992](https://github.com/getsentry/sentry-javascript/pull/23992) Stop tagging `DOMException.code` on browser events
 
 I also co-authored merged changes in [LiteLLM](https://github.com/BerriAI/litellm/pull/58652) and [Gumroad](https://github.com/antiwork/gumroad/pull/6904).
 
-## All projects
+## `~/all-projects`
 
 <details>
 <summary><b>80 public projects, grouped by type</b></summary>
@@ -163,4 +170,4 @@ I also co-authored merged changes in [LiteLLM](https://github.com/BerriAI/litell
 
 Forks and empty repositories are left out. [Browse every repository](https://github.com/RealBhupesh?tab=repositories).
 
-<sub>The header is a computed flow field: inviscid air around a NACA 4418 airfoil at 7°, drawn by [`scripts/hero.py`](./scripts/hero.py).</sub>
+<sub>The header is real solver output: inviscid flow and surface pressure from a vortex panel method, in about 200 lines of [`scripts/hero.py`](./scripts/hero.py).</sub>

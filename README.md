@@ -1,11 +1,11 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <img src="./assets/hero-light.svg" alt="Bhupesh Cholake. Computed airflow around a NACA 4418 airfoil, with its surface pressure plotted below." width="100%">
+    <img src="./assets/hero-light.svg" alt="Bhupesh Cholake. A git graph of 50 pull requests merged into 31 upstream projects." width="100%">
   </picture>
 </p>
 
-I build AI agents, research tools that show their sources, and physics solvers.
+I build AI agents, research tools that show their sources, and full-stack apps.
 
 ```text
 $ repos --by-language
@@ -33,7 +33,7 @@ Kotlin     ███                   4
 
 - **[STOCKEX](https://github.com/RealBhupesh/stokex-research-harness-for-your-agents)**: Indian equity research that only uses what was known at a chosen date, plus an LBO engine that exports a live Excel model.
 - **[Relay](https://github.com/RealBhupesh/harness)**: a coding-agent harness that resumes interrupted work and verifies results independently. In development.
-- **[Physicore PCANN](https://github.com/RealBhupesh/physicore-pcann)**: a neural network for airfoil flow with custom autodiff and physics residuals, alongside a [CFD kernel for the NACA 4418](https://github.com/RealBhupesh/naca4418-cfd-kernel).
+- **[WakeMate](https://github.com/RealBhupesh/Wake)**: a consent-based remote alarm. A trusted friend rings your Android phone from their iPhone, inside hours you set. In testing.
 - **[Mirro](https://github.com/RealBhupesh/Mirro)** · [live](https://mirro-teal.vercel.app): mirrors the camera video other people see in Google Meet and Teams. Chrome extension and macOS app.
 - **[Nestly Homes](https://github.com/RealBhupesh/nestly-homes)** · [live](https://nestly-homes.vercel.app): housing search with maps, tours, messaging and owner tools.
 - **[AI Fitness Coach](https://github.com/RealBhupesh/ai-fitness-coach)**: exercise feedback from pose tracking that runs in the browser.
@@ -83,13 +83,6 @@ I also co-authored merged changes in [LiteLLM](https://github.com/BerriAI/litell
 - [Evidence-Check-](https://github.com/RealBhupesh/Evidence-Check-): Checks financial claims against source filings
 - [apasaiproject](https://github.com/RealBhupesh/apasaiproject): APAS, a multi-tenant GraphRAG reference with claim checks and synthetic data
 - [indian-shopify-stores](https://github.com/RealBhupesh/indian-shopify-stores): Finds Indian Shopify stores and keeps only those with proof of operation
-
-### Physics
-
-- [physicore-pcann](https://github.com/RealBhupesh/physicore-pcann): Physics-controlled neural network for 2D airfoil flow
-- [naca4418-cfd-kernel](https://github.com/RealBhupesh/naca4418-cfd-kernel): Finite-volume RANS solver for a NACA 4418 airfoil
-- [aeroassist](https://github.com/RealBhupesh/aeroassist): Local aerodynamic analysis with 3D visualization
-- [physicore-website](https://github.com/RealBhupesh/physicore-website): Physicore demo site
 
 ### Developer tools and extensions
 
@@ -166,8 +159,15 @@ I also co-authored merged changes in [LiteLLM](https://github.com/BerriAI/litell
 - [vanilla-js-todo](https://github.com/RealBhupesh/vanilla-js-todo): To-do app in plain JavaScript
 - [single-file-todo-app](https://github.com/RealBhupesh/single-file-todo-app): To-do app in one HTML file
 
+### Simulation
+
+- [physicore-pcann](https://github.com/RealBhupesh/physicore-pcann): Physics-controlled neural network for 2D airfoil flow
+- [naca4418-cfd-kernel](https://github.com/RealBhupesh/naca4418-cfd-kernel): Finite-volume RANS solver for a NACA 4418 airfoil
+- [aeroassist](https://github.com/RealBhupesh/aeroassist): Local aerodynamic analysis with 3D visualization
+- [physicore-website](https://github.com/RealBhupesh/physicore-website): Physicore demo site
+
 </details>
 
 Forks and empty repositories are left out. [Browse every repository](https://github.com/RealBhupesh?tab=repositories).
 
-<sub>The header is real solver output: inviscid flow and surface pressure from a vortex panel method, in about 200 lines of [`scripts/hero.py`](./scripts/hero.py).</sub>
+<sub>Each branch in the header is a real pull request, drawn by [`scripts/hero.py`](./scripts/hero.py).</sub>

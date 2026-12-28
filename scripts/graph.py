@@ -1,11 +1,11 @@
-"""Draw assets/hero-{dark,light}.svg: a git graph of everything in the README.
+"""Draw assets/graph-{dark,light}.svg: a git graph of everything in the README.
 
 Each group in the README's project list is a branch and each project on it is a
 commit, placed in the order the repositories were created. Merged upstream pull
 requests form the last branch.
 
     pip install fonttools brotli
-    python scripts/hero.py repos.json pulls.json geist-mono-latin-600-normal.woff2 geist-mono-latin-400-normal.woff2
+    python scripts/graph.py repos.json pulls.json geist-mono-latin-400-normal.woff2
 
 repos.json is {"owner/name": "created_at", ...}. pulls.json is the GitHub issue
 search response for the merged pull requests.
@@ -24,7 +24,7 @@ from fontTools.ttLib import TTFont
 ROOT = Path(__file__).resolve().parents[1]
 W = 1280
 LEFT, RIGHT = 372, 1232  # x range of the graph
-MAIN, ROW = 246, 46  # y of the main line, and branch spacing
+MAIN, ROW = 24, 46  # y of the main line, and branch spacing
 THEMES = {
     "dark": dict(ink="#f0f3f6", dim="#9aa4af", bg="#0d1117", accent="#3fe08f"),
     "light": dict(ink="#14181d", dim="#5b6570", bg="#ffffff", accent="#0b8a4b"),
@@ -64,9 +64,9 @@ def groups(created):
         yield SHORT.get(title, title.lower().replace(" ", "-")), sorted((created[r], r.split("/")[1]) for r in repos)
 
 
-def main(repos, pulls, bold, regular):
+def main(repos, pulls, regular):
     created, pulls = json.loads(Path(repos).read_text()), json.loads(Path(pulls).read_text())
-    bold, regular = TTFont(bold), TTFont(regular)
+    regular = TTFont(regular)
     assert len(pulls["items"]) == pulls["total_count"], "more than one page of results"
     rows = list(groups(created))
     times = sorted(t for _, r in rows for t, _ in r)
@@ -116,8 +116,6 @@ def main(repos, pulls, bold, regular):
             ticks += outline(regular, label, last - 6, base + 46, 18)
 
     total = len(times)
-    name = outline(bold, "bhupesh cholake", 2, 82, 84, -0.05)
-    line = outline(regular, "$ git log --graph --all", 6, 146, 27)
     stat = f"{total} projects, {len(merged)} merged pull requests"
     defs = "".join(f'<path id="b{i}" d="{d}" pathLength="1000"/>' for i, d in enumerate(paths))
     uses = "".join(f'<use href="#b{i}"/>' for i in range(len(paths)))
@@ -125,15 +123,14 @@ def main(repos, pulls, bold, regular):
         f'<use href="#b{i}" style="animation-duration:{9 + i * 37 % 5}s;animation-delay:-{i * 0.618 % 1 * 12:.1f}s"/>' for i in range(len(paths))
     )
     for theme, c in THEMES.items():
-        svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {base + 66}" role="img" aria-label="Bhupesh Cholake. {stat}.">
+        svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {base + 66}" role="img" aria-label="{stat}, by area">
 <style>
 .pulse use{{stroke-dasharray:26 1000;stroke-dashoffset:26;animation:run linear infinite}}
 @keyframes run{{to{{stroke-dashoffset:-1000}}}}
 @media (prefers-reduced-motion:reduce){{.pulse{{display:none}}}}
 </style>
 <defs>{defs}</defs>
-<path d="{line}" fill="{c['dim']}"/>
-<path d="{name}{outline(regular, stat, 6, 186, 27)}{text}" fill="{c['ink']}"/>
+<path d="{text}" fill="{c['ink']}"/>
 <g fill="none" stroke-linecap="round">
 <g stroke="{c['dim']}" stroke-width="1.8" stroke-opacity=".55">{uses}</g>
 <path d="M{LEFT - 60} {MAIN}H{RIGHT}" stroke="{c['ink']}" stroke-width="2.5"/>
@@ -145,9 +142,9 @@ def main(repos, pulls, bold, regular):
 <path d="{outline(regular, 'main', 4, MAIN + 7, 21)}{counts}{ticks}" fill="{c['dim']}"/>
 </svg>
 """
-        (ROOT / "assets" / f"hero-{theme}.svg").write_text(svg)
+        (ROOT / "assets" / f"graph-{theme}.svg").write_text(svg)
     print(stat, [(b, len(r)) for b, r in rows])
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:5])
+    main(*sys.argv[1:4])

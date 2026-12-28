@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <img src="./assets/hero-light.svg" alt="Bhupesh Cholake. A git graph with one branch per area of work: finance and private equity, AI agents, developer tools, mobile, web apps, sites, simulation, experiments and open source." width="100%">
-  </picture>
+  <img src="./assets/terminal.svg" alt="Bhupesh Cholake. A market terminal listing eight projects across private equity, equities, AI agents, developer tools, mobile and web, with weekly commits for each, and a tape of merged pull requests." width="100%">
 </p>
 
 I build private equity and finance tools, AI agents, developer tools, and mobile and web apps.
@@ -27,7 +24,7 @@ Kotlin     ███                   4
 | **[Beacon](https://github.com/RealBhupesh/beacon-uptime)** | Uptime monitoring on Cloudflare: API checks every minute, browser journeys, incidents and a public status page. | 27&nbsp;Dec |
 | **[Legolas](https://github.com/RealBhupesh/legolas)** | Turns an acquisition thesis into a ranked list of companies, and checks each claim against the page it was read from. | 25&nbsp;Dec |
 | **[VISIONJAR](https://github.com/RealBhupesh/praneeth-jarvis)** | Offline-first Android planner that moves unfinished work into real openings in your week. | 21&nbsp;Dec |
-| **[Bell](https://github.com/RealBhupesh/Bell-Agentic-Discord-Bot)** | Discord bot with moderation, AI chat and a deadpan personality. | 3&nbsp;Dec |
+| **[Bell](https://github.com/RealBhupesh/Bell-Agentic-Discord-Bot)** | Discord bot with moderation, AI chat and a deadpan personality. | 2&nbsp;Dec |
 
 ## `~/selected`
 
@@ -52,6 +49,11 @@ Kotlin     ███                   4
 I also co-authored merged changes in [LiteLLM](https://github.com/BerriAI/litellm/pull/58652) and [Gumroad](https://github.com/antiwork/gumroad/pull/6904).
 
 ## `~/all-projects`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/graph-dark.svg">
+  <img src="./assets/graph-light.svg" alt="Git graph of all projects, with one branch per area of work and open source last." width="100%">
+</picture>
 
 <details>
 <summary><b>81 public projects, grouped by type</b></summary>
@@ -165,4 +167,4 @@ I also co-authored merged changes in [LiteLLM](https://github.com/BerriAI/litell
 
 Forks and empty repositories are left out. [Browse every repository](https://github.com/RealBhupesh?tab=repositories).
 
-<sub>The header is drawn from the list above by [`scripts/hero.py`](./scripts/hero.py): each dot is a project, placed when its repository was created, or a merged pull request.</sub>
+<sub>Header and graph are drawn from git history and GitHub data by [`scripts/`](./scripts), as of 28 December 2026. Commit counts cover all contributors, and activity bars are scaled per project.</sub>

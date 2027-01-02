@@ -7,51 +7,22 @@
 
 I build private equity and finance tools, AI agents, developer tools, and mobile and web apps.
 
-```text
-$ repos --by-language
-TypeScript ████████████████████ 31
-JavaScript █████████            14
-HTML       ████████             12
-Python     ██████               10
-Kotlin     ███                   4
-```
-
 [Website](https://www.bhupeshcholake.in) · [Email](mailto:realbhupesh@gmail.com) · [All projects](#all-projects)
 
-## `~/now`
+## Featured projects
 
-| Project | What it does | Updated |
-| :-- | :-- | --: |
-| **[Buyout Radar](https://github.com/RealBhupesh/Buyout-Radar)** · [live](https://buyout-radar.vercel.app/tour) | Screens listed Indian companies as buyout targets. Every reported figure cites the annual-report page it came from. | 28&nbsp;Dec |
-| **[Levi](https://github.com/krishkava29/levi)** · with [@krishkava29](https://github.com/krishkava29) | Finds founder-owned US businesses for private equity, from a searchable company directory. Works inside AI assistants over MCP. | 27&nbsp;Dec |
-| **[Beacon](https://github.com/RealBhupesh/beacon-uptime)** | Uptime monitoring on Cloudflare: API checks every minute, browser journeys, incidents and a public status page. | 27&nbsp;Dec |
-| **[Legolas](https://github.com/RealBhupesh/legolas)** | Turns an acquisition thesis into a ranked list of companies, and checks each claim against the page it was read from. | 25&nbsp;Dec |
-| **[VISIONJAR](https://github.com/RealBhupesh/praneeth-jarvis)** | Offline-first Android planner that moves unfinished work into real openings in your week. | 21&nbsp;Dec |
-| **[Bell](https://github.com/RealBhupesh/Bell-Agentic-Discord-Bot)** | Discord bot with moderation, AI chat and a deadpan personality. | 3&nbsp;Dec |
+- **[Buyout Radar](https://github.com/RealBhupesh/Buyout-Radar)** screens listed Indian companies for buyouts. Trace each reported figure to the exact page in the annual report. [Take the live tour](https://buyout-radar.vercel.app/tour).
+- **[Beacon](https://github.com/RealBhupesh/beacon-uptime)** checks APIs every minute, tests user journeys in a browser, and publishes incidents on a public status page. It runs on Cloudflare.
+- **[Bell](https://github.com/RealBhupesh/Bell-Agentic-Discord-Bot)** moderates Discord servers and answers questions with a deadpan sense of humor.
 
-## `~/selected`
+## Merged open-source fixes
 
-- **[STOCKEX](https://github.com/RealBhupesh/stokex-research-harness-for-your-agents)**: Indian equity research that only uses what was known at a chosen date, plus an LBO engine that exports a live Excel model.
-- **[Relay](https://github.com/RealBhupesh/harness)**: a coding-agent harness that resumes interrupted work and verifies results independently. In development.
-- **[WakeMate](https://github.com/RealBhupesh/Wake)**: a consent-based remote alarm. A trusted friend rings your Android phone from their iPhone, inside hours you set. In testing.
-- **[Mirro](https://github.com/RealBhupesh/Mirro)** · [live](https://mirro-teal.vercel.app): mirrors the camera video other people see in Google Meet and Teams. Chrome extension and macOS app.
-- **[Nestly Homes](https://github.com/RealBhupesh/nestly-homes)** · [live](https://nestly-homes.vercel.app): housing search with maps, tours, messaging and owner tools.
-- **[AI Fitness Coach](https://github.com/RealBhupesh/ai-fitness-coach)**: exercise feedback from pose tracking that runs in the browser.
+- **XState** — I fixed a bug that kept sending store events to an inspector after its first callback threw. Other subscriptions stay active. [#6054](https://github.com/statelyai/xstate/pull/6054)
+- **Cloudflare Workers** — I stopped Wrangler’s local state writes from triggering Vite’s hot update hooks on ordinary requests. [#15574](https://github.com/cloudflare/workers-sdk/pull/15574)
 
-## `~/upstream`
+[All merged contributions](https://github.com/search?q=is%3Apr+author%3ARealBhupesh+is%3Amerged+-user%3ARealBhupesh+-repo%3Akrishkava29%2Flevi&type=pullrequests)
 
-**50 pull requests merged across 31 upstream projects**, with 149 open and 87 closed without merging, as of 28 December 2026. [See them all](https://github.com/search?q=is%3Apr+author%3ARealBhupesh+is%3Amerged+-user%3ARealBhupesh+-repo%3Akrishkava29%2Flevi&type=pullrequests).
-
-- `28 Dec` **oras-project/oras** [#2808](https://github.com/oras-project/oras/pull/2808) Make terminal handler selection testable
-- `27 Dec` **dbcli/litecli** [#292](https://github.com/dbcli/litecli/pull/292) Support `.separator` for imports and CSV output
-- `08 Dec` **openclaw/openclaw** [#214794](https://github.com/openclaw/openclaw/pull/214794) Restore tool calls that completed during a disconnect
-- `03 Dec` **dagster-io/dagster** [#34166](https://github.com/dagster-io/dagster/pull/34166) Raise an error when distinct dbt tests map to the same asset check
-- `12 Sep` **cloudflare/workers-sdk** [#15574](https://github.com/cloudflare/workers-sdk/pull/15574) Stop Vite's file watcher reacting to Wrangler's own writes
-- `03 Sep` **getsentry/sentry-javascript** [#23992](https://github.com/getsentry/sentry-javascript/pull/23992) Stop tagging `DOMException.code` on browser events
-
-I also co-authored merged changes in [LiteLLM](https://github.com/BerriAI/litellm/pull/58652) and [Gumroad](https://github.com/antiwork/gumroad/pull/6904).
-
-## `~/all-projects`
+## All projects
 
 <details>
 <summary><b>81 public projects, grouped by type</b></summary>
@@ -166,3 +137,12 @@ I also co-authored merged changes in [LiteLLM](https://github.com/BerriAI/litell
 Forks and empty repositories are left out. [Browse every repository](https://github.com/RealBhupesh?tab=repositories).
 
 <sub>The header is drawn from the list above by [`scripts/hero.py`](./scripts/hero.py): each dot is a project, placed when its repository was created, or a merged pull request.</sub>
+
+```text
+$ repos --by-language
+TypeScript ████████████████████ 31
+JavaScript █████████            14
+HTML       ████████             12
+Python     ██████               10
+Kotlin     ███                   4
+```
